@@ -324,5 +324,53 @@
     "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
     "timestamp": "08:41",
     "addedAt": "2027-01-01"
+  },
+  {
+    "id": "rectangle",
+    "name": "Rectangle",
+    "krName": "렉탱글",
+    "category": "productivity",
+    "color": "emerald",
+    "icon": "sparkles",
+    "badge": "화면 분할 필수 앱",
+    "pricing": "완전 무료 · 오픈소스",
+    "isOpenSource": true,
+    "isFree": true,
+    "featured": false,
+    "tagline": "단축키와 마우스 드래그만으로 맥북 창을 좌·우·상·하·4분할로 깔끔하게 정리해 주는 국민 오픈소스 창 관리 앱. 수업 자료와 문서를 나란히 띄워 작업할 때 필수입니다.",
+    "features": [
+      {
+        "title": "단축키 원클릭 창 분할",
+        "desc": "Control + Option + 방향키만으로 현재 창을 왼쪽 절반, 오른쪽 절반, 전체 화면으로 즉시 배치",
+        "tag": "⌃⌥ + 방향키"
+      },
+      {
+        "title": "화면 가장자리 드래그 스냅",
+        "desc": "윈도우처럼 창을 화면 좌·우 끝이나 모서리로 끌어다 놓으면 자동으로 절반·4분할 크기에 맞춰 정렬",
+        "tag": "드래그 스냅"
+      },
+      {
+        "title": "다중 모니터 & 맞춤 단축키",
+        "desc": "외장 모니터 간 창 이동, 1/3·2/3 분할, 나만의 단축키 커스터마이징까지 무료로 완벽 지원",
+        "tag": "MIT 오픈소스"
+      }
+    ],
+    "setupTip": "설치 후 시스템 설정 → 개인정보 보호 및 보안 → 손쉬운 사용에서 Rectangle을 허용하고, 앱 설정에서 '로그인 시 실행'과 '추천 단축키(Recommended)'를 선택하면 바로 쓸 수 있습니다.",
+    "setupSteps": [],
+    "installNote": "",
+    "links": {
+      "primaryLabel": "공식 홈페이지 다운로드",
+      "primaryUrl": "https://rectangleapp.com/",
+      "secondaryLabel": "GitHub",
+      "secondaryUrl": "https://github.com/rxhanson/Rectangle"
+    },
+    "brewCask": "rectangle",
+    "tags": ["창분할", "화면분할", "윈도우관리", "단축키", "생산성", "스냅", "멀티모니터"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "AI 추천 시범 추가 (/add-mac-app)",
+    "sourceUrl": "",
+    "timestamp": "",
+    "addedAt": "2027-01-01"
   }
 ]
