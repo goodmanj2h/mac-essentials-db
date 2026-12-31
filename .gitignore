@@ -1,0 +1,24 @@
+# macOS 시스템 파일
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python 캐시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 에디터 및 임시 파일
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 보안: 민감한 환경변수/키 파일은 절대 커밋 금지
+.env
+.env.*
+*.pem
+*.key
+secrets.*

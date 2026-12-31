@@ -1,0 +1,328 @@
+[
+  {
+    "id": "vorssaint",
+    "name": "Vorssaint",
+    "krName": "보어 세인트",
+    "category": "productivity",
+    "color": "blue",
+    "icon": "wrench",
+    "badge": "필수 중의 필수 앱",
+    "pricing": "완전 무료 · 오픈소스",
+    "isOpenSource": true,
+    "isFree": true,
+    "featured": true,
+    "tagline": "“아니, 맥북은 왜 이게 안 되지?” 싶은 모든 불편함을 앱 하나로 해결! 수많은 유료·무료 유틸리티(암페타민, 런캣, AltTab, 볼륨 믹서 등)를 대체하는 모듈형 맥북 스위스 아미 나이프.",
+    "features": [
+      {
+        "title": "절전 방지",
+        "desc": "대용량 파일 이동·영상 업로드·렌더링 시 슬립 방지. 덮개를 닫고도 작업 유지, 원하는 시간 지정 및 특정 앱 실행 시 자동 활성화 가능.",
+        "tag": "암페타민 대체"
+      },
+      {
+        "title": "볼륨 믹서",
+        "desc": "맥에 기본으로 없는 앱별 음량 조절 지원. 특정 앱만 음소거하거나, 음악 앱만 별도 연결된 스피커로 출력 장치 분리 가능.",
+        "tag": "윈도우처럼 제어"
+      },
+      {
+        "title": "시스템 정보",
+        "desc": "CPU, 메모리 등 맥북의 리소스를 현재 얼마나 어떻게 사용하고 있는지 메뉴바에서 직관적으로 모니터링.",
+        "tag": "런캣 대체"
+      },
+      {
+        "title": "클립보드",
+        "desc": "지금까지 복사해 온 텍스트·항목 기록을 바로 확인하고 재복사·붙여넣기 지원. 설정에서 항목 보관 기간 커스텀 가능.",
+        "tag": "도구 탭"
+      },
+      {
+        "title": "청소 모드",
+        "desc": "키보드 닦을 때 오입력 방지를 위해 키보드 입력을 일시 잠금. 청소가 끝나면 ESC 키를 5번 눌러 간편하게 해제.",
+        "tag": "ESC 5회 해제"
+      },
+      {
+        "title": "윈도우 전환기",
+        "desc": "앱 아이콘만 보여주는 맥 기본 ⌘+Tab 대신, 윈도우처럼 열린 창 미리보기를 띄워 빠르게 전환.",
+        "tag": "Cmd + Tab 강화"
+      },
+      {
+        "title": "독(Dock) 미리보기",
+        "desc": "하단 Dock 아이콘에 마우스를 가져다 대기만 해도 열려 있는 창을 썸네일로 미리보기 표시. 같은 앱이 여러 창 켜져 있을 때 원하는 창을 바로 선택 가능.",
+        "tag": "다중 창 선택"
+      }
+    ],
+    "setupTip": "필요한 모듈만 선택 설치하고, 상단 아이콘 → 설정 → 일반에서 '로그인 시 실행'을 켜 두면 가장 편리합니다.",
+    "setupSteps": [
+      "공식 GitHub 최신 릴리즈 → Assets에서 .dmg 다운로드(영상 기준 v3.4.7) → Applications 폴더 이동 후 한국어 설정.",
+      "초기 추천 모듈 선택: 기본 기능, 윈도우 전환기, 독 미리보기, 클립보드, 청소 모드 선택 후 권한 부여 (추후 설정→기능에서 자유롭게 추가/삭제).",
+      "상단 아이콘 → 설정 → 일반 → '로그인 시 실행' ON! '메뉴 막대' 탭에서 기능 순서 및 기본 아이콘 변경 가능."
+    ],
+    "installNote": "",
+    "links": {
+      "primaryLabel": "GitHub 최신 릴리즈 (DMG)",
+      "primaryUrl": "https://github.com/vorssaint/vorssaint-utils/releases",
+      "secondaryLabel": "공식 홈페이지",
+      "secondaryUrl": "https://vorssaint.com/"
+    },
+    "brewCask": "vorssaint",
+    "tags": ["올인원", "절전방지", "볼륨믹서", "클립보드", "청소모드", "윈도우전환", "독미리보기", "암페타민", "런캣"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "유튜브 더신자 (TheSINZA)",
+    "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
+    "timestamp": "00:01",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "phosphene",
+    "name": "Phosphene",
+    "krName": "포스핀",
+    "category": "media",
+    "color": "purple",
+    "icon": "image",
+    "badge": "라이브 배경·잠금화면",
+    "pricing": "완전 무료 · 오픈소스",
+    "isOpenSource": true,
+    "isFree": true,
+    "featured": false,
+    "tagline": "맥북 기본 제공 배경 외에 내가 원하는 영상(MP4, MOV 등)을 움직이는 배경화면과 잠금화면 모두에 적용해 주는 오픈소스 앱. Apple Aerial 시스템 파이프라인을 활용해 앱을 꺼도 매끄럽게 유지됩니다.",
+    "features": [
+      {
+        "title": "바탕화면 + 잠금화면 동시 적용",
+        "desc": "고양이 영상 등 내가 원하는 커스텀 라이브 영상 배경을 바탕화면과 잠금화면에 동시에 완벽 지원"
+      },
+      {
+        "title": "배터리 & 발열 최적화",
+        "desc": "가려진 화면 자동 일시정지, 라이트/다크 모드 페어 및 Steam Wallpaper Engine 변환 지원"
+      }
+    ],
+    "setupTip": "① GitHub 최신 릴리즈에서 DMG 다운로드 및 설치 → ② 상단바 아이콘 Library에서 영상 추가 → ③ 추가한 영상 클릭 후 우측 Open Wallpaper Settings 클릭 → ④ 맥 시스템 설정 > 배경화면에 새로 생긴 Phosphene 메뉴에서 적용!",
+    "setupSteps": [],
+    "installNote": "",
+    "links": {
+      "primaryLabel": "GitHub 최신 릴리즈 (DMG)",
+      "primaryUrl": "https://github.com/kageroumado/phosphene/releases",
+      "secondaryLabel": "저장소 보기",
+      "secondaryUrl": "https://github.com/kageroumado/phosphene"
+    },
+    "brewCask": "phosphene",
+    "tags": ["배경화면", "잠금화면", "라이브배경", "영상배경", "꾸미기", "월페이퍼"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "유튜브 더신자 (TheSINZA)",
+    "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
+    "timestamp": "04:06",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "folder-hub",
+    "name": "Folder Hub",
+    "krName": "폴더 허브",
+    "category": "productivity",
+    "color": "amber",
+    "icon": "folder",
+    "badge": "노치 퀵 폴더",
+    "pricing": "무료 (Pro 선택)",
+    "isOpenSource": false,
+    "isFree": true,
+    "featured": false,
+    "tagline": "화면 상단 가운데(노치 영역)로 마우스를 올리면 숨겨둔 자주 쓰는 폴더가 즉시 펼쳐지는 생산성 앱. 영상 편집이나 프로젝트 작업 중 깊은 폴더를 반복해서 찾아 헤매는 시간을 획기적으로 줄여줍니다.",
+    "features": [
+      {
+        "title": "무료 버전으로도 충분",
+        "desc": "기본 1개 워크스페이스 무료 제공 (다중 워크스페이스 필요 시 유료 업그레이드 선택 가능)"
+      },
+      {
+        "title": "드래그 앤 드롭 & 미리보기",
+        "desc": "파일을 바로 끌어다 이동하거나 스페이스바로 퀵룩 미리보기 가능"
+      }
+    ],
+    "setupTip": "① Mac App Store에서 설치 후 상단 아이콘 Settings에서 Launch at Login 켜기 → ② 화면 상단 가운데 호버 후 우측 '+' 버튼 클릭 → ③ 이름·아이콘 지정 후 서브 폴더 자동 포함 또는 폴더 개별 선택 후 Add!",
+    "setupSteps": [],
+    "installNote": "💡 Mac App Store에서 \"Folder Hub\" 검색으로 간편 설치 (무료 · 앱 내 구입 선택)",
+    "links": {
+      "primaryLabel": "Mac App Store 다운로드",
+      "primaryUrl": "https://apps.apple.com/kr/app/folder-hub-file-browser/id6473019059",
+      "secondaryLabel": "",
+      "secondaryUrl": ""
+    },
+    "brewCask": null,
+    "tags": ["노치", "폴더관리", "파일관리", "드래그앤드롭", "앱스토어", "생산성"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "유튜브 더신자 (TheSINZA)",
+    "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
+    "timestamp": "05:25",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "handy",
+    "name": "Handy",
+    "krName": "핸디",
+    "category": "productivity",
+    "color": "emerald",
+    "icon": "mic",
+    "badge": "오프라인 AI 받아쓰기",
+    "pricing": "완전 무료 · 오픈소스",
+    "isOpenSource": true,
+    "isFree": true,
+    "featured": false,
+    "tagline": "맥 기본 받아쓰기와 차원이 다른 인식률을 보여주는 무료 오픈소스 음성 인식 앱. 원하는 AI 음성 모델을 맥북 내부에서 직접 구동해 인터넷 없이도 빠르고 안전하게 받아쓸 수 있습니다.",
+    "features": [
+      {
+        "title": "100% 오프라인 & 프라이버시",
+        "desc": "음성이 클라우드로 전송되지 않고 내 맥북 GPU/엔진에서 즉시 처리"
+      },
+      {
+        "title": "직관적 단축키 입력",
+        "desc": "어떤 텍스트 입력창이든 단축키를 누른 채 말하고 떼면 즉시 붙여넣기 완료"
+      }
+    ],
+    "setupTip": "설치 후 마이크·손쉬운 사용 권한을 허용하고, 모델 선택 화면에서 Whisper Large v3 Turbo 모델을 다운로드해 사용해 보세요! (한국어 인식 정확도 & 속도 최적)",
+    "setupSteps": [],
+    "installNote": "",
+    "links": {
+      "primaryLabel": "공식 사이트 다운로드",
+      "primaryUrl": "https://handy.computer/",
+      "secondaryLabel": "GitHub",
+      "secondaryUrl": "https://github.com/cjpais/handy"
+    },
+    "brewCask": "handy",
+    "tags": ["AI", "받아쓰기", "음성인식", "오프라인", "Whisper", "로컬AI", "STT"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "유튜브 더신자 (TheSINZA)",
+    "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
+    "timestamp": "06:46",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "iina",
+    "name": "IINA",
+    "krName": "이나",
+    "category": "media",
+    "color": "rose",
+    "icon": "play",
+    "badge": "국민 맥 플레이어",
+    "pricing": "완전 무료 · 오픈소스",
+    "isOpenSource": true,
+    "isFree": true,
+    "featured": false,
+    "tagline": "맥북 사용자라면 거의 대부분 설치하는 부동의 1위 오픈소스 동영상 플레이어. 기본 QuickTime Player의 포맷 제약과 불편함을 완벽하게 대체합니다.",
+    "features": [
+      {
+        "title": "압도적 포맷 호환성",
+        "desc": "mpv 엔진 기반으로 MKV, AVI 등 거의 모든 영상·오디오 코덱 재생"
+      },
+      {
+        "title": "플레이어 편의 기능 완비",
+        "desc": "별도 자막 불러오기, 간편한 배속 조절, 재생 목록 관리, PIP·트랙패드 제스처 지원"
+      },
+      {
+        "title": "macOS 네이티브 UI",
+        "desc": "다크 모드와 깔끔한 디자인으로 기본 앱처럼 자연스러운 사용감"
+      }
+    ],
+    "setupTip": "공식 홈페이지(iina.io)에서 최신 버전 다운로드 → 실행 후 Applications 폴더로 드래그하면 끝!",
+    "setupSteps": [],
+    "installNote": "",
+    "links": {
+      "primaryLabel": "공식 홈페이지 다운로드",
+      "primaryUrl": "https://iina.io/",
+      "secondaryLabel": "GitHub",
+      "secondaryUrl": "https://github.com/iina/iina"
+    },
+    "brewCask": "iina",
+    "tags": ["동영상", "플레이어", "자막", "MKV", "배속", "미디어", "QuickTime대체"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "유튜브 더신자 (TheSINZA)",
+    "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
+    "timestamp": "07:31",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "thaw",
+    "name": "Thaw",
+    "krName": "쏘",
+    "category": "menubar",
+    "color": "cyan",
+    "icon": "tray",
+    "badge": "메뉴바 정리",
+    "pricing": "완전 무료 · 오픈소스",
+    "isOpenSource": true,
+    "isFree": true,
+    "featured": false,
+    "tagline": "유용한 앱을 설치할수록 복잡해지고 노치에 가려지는 상단 메뉴바를 깔끔하게 숨겨주는 오픈소스 메뉴바 관리자. 인기 앱 Ice의 최신 macOS 대응 포크 프로젝트입니다.",
+    "features": [
+      {
+        "title": "원클릭 아이콘 토글",
+        "desc": "상단 상자 모양 아이콘을 클릭할 때마다 숨겨둔 아이콘들이 깔끔하게 나왔다 들어감"
+      },
+      {
+        "title": "자유로운 레이아웃 커스터마이징",
+        "desc": "항상 보일 중요 아이콘과 숨길 아이콘, 배치 순서까지 직관적 설정"
+      }
+    ],
+    "setupTip": "① 공식 GitHub에서 DMG 다운로드 및 권한 부여 → ② 상단 상자 모양 아이콘 우클릭 → 설정 → 레이아웃(Layout) → ③ 자주 보는 아이콘은 '항상 표시', 나머지는 '숨김' 영역으로 배치!",
+    "setupSteps": [],
+    "installNote": "❄️ 무료 오픈소스 (GPL-3.0) · 기존 Ice 사용자도 매끄럽게 전환 가능",
+    "links": {
+      "primaryLabel": "GitHub 최신 릴리즈 (DMG)",
+      "primaryUrl": "https://github.com/thaw-app/Thaw/releases",
+      "secondaryLabel": "저장소 보기",
+      "secondaryUrl": "https://github.com/thaw-app/Thaw"
+    },
+    "brewCask": null,
+    "tags": ["메뉴바", "상단바", "아이콘숨기기", "Ice대체", "노치정리"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "유튜브 더신자 (TheSINZA)",
+    "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
+    "timestamp": "08:03",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "whatcable",
+    "name": "WhatCable",
+    "krName": "왓 케이블",
+    "category": "menubar",
+    "color": "indigo",
+    "icon": "bolt",
+    "badge": "USB-C 케이블 진단",
+    "pricing": "무료 오픈소스 (Pro 선택)",
+    "isOpenSource": true,
+    "isFree": true,
+    "featured": false,
+    "tagline": "겉보기엔 다 똑같은 USB-C 케이블의 진짜 스펙을 알려주는 진단 앱. 연결 즉시 충전 속도(고속/저속 여부)와 데이터 전송 규격을 상단 메뉴바에서 한눈에 보여줍니다.",
+    "features": [
+      {
+        "title": "충전 속도 진단",
+        "desc": "충전기와 케이블의 지원 전력(W)과 실제 고속 충전 여부를 알기 쉽게 설명"
+      },
+      {
+        "title": "데이터 & 디스플레이 규격",
+        "desc": "충전 전용(USB 2.0)인지, 40Gbps 썬더볼트/USB4 케이블인지 즉시 판별"
+      },
+      {
+        "title": "Apple Silicon macOS 14+ 지원",
+        "desc": "무료 오픈소스(일부 실시간 측정 Pro 옵션 선택 가능), 한국어 포함 21개 언어"
+      }
+    ],
+    "setupTip": "집에 굴러다니는 USB-C 케이블을 하나씩 맥북에 꽂고 상단 케이블 아이콘을 눌러 고속 충전/고속 데이터용 케이블만 골라내 보세요!",
+    "setupSteps": [],
+    "installNote": "",
+    "links": {
+      "primaryLabel": "공식 홈페이지 다운로드",
+      "primaryUrl": "https://www.whatcable.uk/",
+      "secondaryLabel": "GitHub",
+      "secondaryUrl": "https://github.com/darrylmorley/whatcable"
+    },
+    "brewCask": "darrylmorley/whatcable/whatcable",
+    "tags": ["USB-C", "케이블진단", "고속충전", "썬더볼트", "하드웨어", "전력측정"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "유튜브 더신자 (TheSINZA)",
+    "sourceUrl": "https://www.youtube.com/watch?v=HEREf9BLzTU",
+    "timestamp": "08:41",
+    "addedAt": "2027-01-01"
+  }
+]
