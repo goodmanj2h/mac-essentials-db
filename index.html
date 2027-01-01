@@ -101,11 +101,12 @@
           </div>
         </div>
 
-        <!-- Homebrew 일괄 설치 생성기 섹션 바로가기 -->
+        <!-- Homebrew 설치법 & 일괄 설치 가이드 바로가기 (모바일 포함 항상 표시) -->
         <a href="#homebrew-guide"
-           class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-500/10 dark:text-emerald-300 dark:hover:bg-emerald-500/20 border border-emerald-200/70 dark:border-emerald-500/20 transition-colors">
+           class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-500/10 dark:text-emerald-300 dark:hover:bg-emerald-500/20 border border-emerald-200/70 dark:border-emerald-500/20 transition-colors">
           <span>🍺</span>
-          <span>Brew 일괄 설치</span>
+          <span class="hidden sm:inline">Homebrew 설치법</span>
+          <span class="sm:hidden">Brew</span>
         </a>
 
         <!-- 다크 / 라이트 모드 전환 버튼 -->
@@ -407,6 +408,28 @@
                     업데이트 복사
                   </button>
                 </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 개별 앱 설치·업데이트·삭제 미니 치트시트 -->
+          <div class="mt-4 rounded-2xl bg-slate-800/40 border border-slate-700/60 p-4">
+            <div class="text-xs font-bold text-slate-200 mb-2.5 flex items-center gap-1.5">
+              <span>📌</span>
+              <span>개별 앱 1개씩 설치 · 업데이트 · 삭제하는 기본 명령어 패턴</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-[11px]">
+              <div class="rounded-xl bg-black/50 border border-slate-800 p-3">
+                <div class="text-emerald-300 font-semibold mb-1">개별 설치 (각 앱 카드에서 바로 복사)</div>
+                <code class="font-mono text-slate-200">brew install --cask &lt;앱이름&gt;</code>
+              </div>
+              <div class="rounded-xl bg-black/50 border border-slate-800 p-3">
+                <div class="text-sky-300 font-semibold mb-1">특정 앱 1개만 최신 버전 업데이트</div>
+                <code class="font-mono text-slate-200">brew upgrade --cask &lt;앱이름&gt;</code>
+              </div>
+              <div class="rounded-xl bg-black/50 border border-slate-800 p-3">
+                <div class="text-rose-300 font-semibold mb-1">설치한 앱 깔끔하게 삭제</div>
+                <code class="font-mono text-slate-200">brew uninstall --cask &lt;앱이름&gt;</code>
               </div>
             </div>
           </div>
@@ -1119,11 +1142,18 @@
 
         const brewCmd = app.brewCask ? `brew install --cask ${app.brewCask}` : '';
         const brewBlock = brewCmd
-          ? `<button type="button" data-copy="${escapeHtml(brewCmd)}"
-                     class="card-copy-btn inline-flex items-center gap-2 px-3.5 py-2.5 text-xs rounded-xl bg-slate-900 dark:bg-slate-950 text-slate-200 hover:text-white border border-slate-700 font-mono transition-colors max-w-full">
-               <span class="truncate"><span class="text-emerald-400 mr-1.5">$</span>${escapeHtml(brewCmd)}</span>
-               <span class="text-slate-400 text-[10px] shrink-0 ml-1">복사</span>
-             </button>`
+          ? `<div class="flex flex-col sm:items-end gap-1 max-w-full">
+               <button type="button" data-copy="${escapeHtml(brewCmd)}"
+                       class="card-copy-btn inline-flex items-center gap-2 px-3.5 py-2.5 text-xs rounded-xl bg-slate-900 dark:bg-slate-950 text-slate-200 hover:text-white border border-slate-700 font-mono transition-colors max-w-full">
+                 <span class="truncate"><span class="text-emerald-400 mr-1.5">$</span>${escapeHtml(brewCmd)}</span>
+                 <span class="text-slate-400 text-[10px] shrink-0 ml-1">복사</span>
+               </button>
+               <div class="text-[11px] text-slate-400 dark:text-slate-500 flex flex-wrap items-center gap-1.5 px-1">
+                 <span>터미널(⌘+Space)에 붙여넣고 Enter</span>
+                 <span>·</span>
+                 <a href="#homebrew-guide" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">Homebrew 처음이라면? →</a>
+               </div>
+             </div>`
           : (app.installNote
               ? `<div class="px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 text-slate-500 dark:text-slate-400 text-xs">${escapeHtml(app.installNote)}</div>`
               : '');
@@ -1257,7 +1287,7 @@
         container.querySelectorAll('.card-copy-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
             const cmd = btn.getAttribute('data-copy');
-            if (cmd) copyTextToClipboard(cmd);
+            if (cmd) copyTextToClipboard(cmd, '복사 완료! 터미널(⌘+Space → 터미널)에 붙여넣고 Enter를 누르세요.');
           });
         });
 
