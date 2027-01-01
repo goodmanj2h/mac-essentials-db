@@ -372,5 +372,149 @@
     "sourceUrl": "",
     "timestamp": "",
     "addedAt": "2027-01-01"
+  },
+  {
+    "id": "vinyl",
+    "name": "Vinyl",
+    "krName": "바이닐",
+    "category": "media",
+    "color": "amber",
+    "icon": "play",
+    "badge": "라이브 턴테이블 배경",
+    "pricing": "유료 (일회성 구매 · 구독 없음)",
+    "isOpenSource": false,
+    "isFree": false,
+    "featured": false,
+    "tagline": "맥북 바탕화면을 사실적인 라이브 턴테이블로 바꿔 주는 데스크톱 꾸미기 앱. Spotify나 Apple Music에서 재생 중인 곡의 앨범 아트가 LP 레코드판 위에서 실시간으로 회전합니다.",
+    "features": [
+      {
+        "title": "실시간 음악 자동 연동",
+        "desc": "별도 계정 로그인 없이 Spotify와 Apple Music의 현재 재생 곡·아티스트·앨범 커버를 즉시 감지해 반영",
+        "tag": "Spotify · Apple Music"
+      },
+      {
+        "title": "3가지 감성 씬 & 실시간 가사",
+        "desc": "클래식 Turntable, 햇살 드는 Listening Room, 은은한 조명의 After Hours 씬과 선택적 라이브 가사 표시 지원",
+        "tag": "3가지 테마 씬"
+      },
+      {
+        "title": "내 배경화면 합성 & 배터리 절약",
+        "desc": "기본 배경을 숨겨 내 배경화면 위에 턴테이블만 배치할 수 있으며, 창이 화면을 가리면 애니메이션을 자동 일시정지",
+        "tag": "macOS 14+"
+      }
+    ],
+    "setupTip": "공식 사이트(vinylformac.com)에서 설치 후 메뉴바 아이콘에서 원하는 씬(Turntable / Listening Room / After Hours)과 프레이밍(Wide / Mid / Close)을 고르고 Apple Music이나 Spotify를 재생하면 바로 연동됩니다.",
+    "setupSteps": [],
+    "installNote": "💿 공식 웹사이트(vinylformac.com) 직접 다운로드 · 구독 없는 일회성 구매 (macOS Sonoma 14+)",
+    "links": {
+      "primaryLabel": "공식 홈페이지 다운로드",
+      "primaryUrl": "https://vinylformac.com/",
+      "secondaryLabel": "",
+      "secondaryUrl": ""
+    },
+    "brewCask": null,
+    "tags": ["턴테이블", "LP", "배경화면", "꾸미기", "Spotify", "AppleMusic", "음악", "라이브배경"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "직접 추가 (IT덕후 추천 앱)",
+    "sourceUrl": "",
+    "timestamp": "",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "veil",
+    "name": "Veil",
+    "krName": "베일",
+    "category": "productivity",
+    "color": "indigo",
+    "icon": "sparkles",
+    "badge": "화면 공유 프라이버시",
+    "pricing": "유료 ($7.90 일회성 · 3일 체험)",
+    "isOpenSource": false,
+    "isFree": false,
+    "featured": false,
+    "tagline": "화상 수업·발표·화면 공유 시 현재 집중하는 창만 선명하게 보여주고, 뒤쪽의 메신저·이메일·브라우저 탭은 자동으로 흐리게 가려 주는 macOS 프라이버시 집중 유틸리티.",
+    "features": [
+      {
+        "title": "배경 창 자동 블러 처리",
+        "desc": "Zoom, Google Meet, Teams, Loom 화면 공유·녹화 중에도 활성 창만 또렷하게 유지하고 배경의 민감한 창을 자동 흐림 처리",
+        "tag": "화면 공유 보호"
+      },
+      {
+        "title": "Frontmost & Cover App 모드",
+        "desc": "클릭하는 창을 따라가는 모드와 발표 슬라이드 등 특정 앱 1개만 고정하는 모드 지원, 마우스 좌우 4회 흔들기로 즉시 토글",
+        "tag": "흔들기 토글"
+      },
+      {
+        "title": "AirPods 시선 감지 & 멀티 모니터",
+        "desc": "호환 AirPods 머리 추적으로 고개를 돌리면 화면을 가려 주는 기능과 다중 모니터 지원 (클라우드 전송 없는 100% 로컬 처리)",
+        "tag": "100% 로컬 처리"
+      }
+    ],
+    "setupTip": "Mac App Store의 동명 앱이 아닌 공식 사이트(veilformac.com)에서 서명된 DMG를 설치한 뒤, 메뉴바에서 블러 강도와 단축키(또는 마우스 흔들기 토글)를 지정해 두면 수업·발표 화면 공유 시 안심하고 사용할 수 있습니다.",
+    "setupSteps": [],
+    "installNote": "🛡️ 공식 웹사이트(veilformac.com) 서명된 DMG 다운로드 · 3일 무료 체험 후 일회성 구매 (Mac 2대)",
+    "links": {
+      "primaryLabel": "공식 홈페이지 다운로드",
+      "primaryUrl": "https://veilformac.com/",
+      "secondaryLabel": "",
+      "secondaryUrl": ""
+    },
+    "brewCask": null,
+    "tags": ["프라이버시", "화면공유", "블러", "집중모드", "발표", "화상회의", "Zoom", "보안"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "직접 추가 (IT덕후 추천 앱)",
+    "sourceUrl": "",
+    "timestamp": "",
+    "addedAt": "2027-01-01"
+  },
+  {
+    "id": "hollow",
+    "name": "Hollow",
+    "krName": "할로우",
+    "category": "productivity",
+    "color": "cyan",
+    "icon": "terminal",
+    "badge": "가상 마을 AI 에이전트",
+    "pricing": "무료 (외부 AI 모델/API 연동)",
+    "isOpenSource": false,
+    "isFree": true,
+    "featured": false,
+    "tagline": "Apple Silicon 맥북에서 여러 AI 에이전트가 작은 가상 마을처럼 협업하며 리서치·문서 작성·반복 업무를 대신 처리해 주는 AI 에이전트 워크스페이스 앱.",
+    "features": [
+      {
+        "title": "가상 마을 AI 에이전트 팀",
+        "desc": "중앙 '시장(Mayor)' 에이전트가 작업을 조율하고 여러 에이전트가 각자 오두막에서 리서치·글쓰기·반복 업무를 분담 처리",
+        "tag": "Agent Village"
+      },
+      {
+        "title": "내 AI 계정 & 로컬 모델 연동",
+        "desc": "기존에 사용 중인 Claude·ChatGPT 계정이나 Ollama 로컬 AI 모델을 연결해 상황에 맞게 활용 가능",
+        "tag": "Claude · ChatGPT · Ollama"
+      },
+      {
+        "title": "일일 예산 제한 & 폴더 샌드박스",
+        "desc": "지정한 로컬 폴더 안에서만 에이전트가 작업하도록 격리하고, 일일 비용 상한선 설정으로 예상치 못한 API 과금을 방지",
+        "tag": "안전·비용 제어"
+      }
+    ],
+    "setupTip": "Apple Silicon(M1 이상, macOS 13+) 맥북에 hollowmere.org에서 설치한 뒤, 사용할 AI 모델(Claude, ChatGPT 또는 로컬 Ollama)을 연결하고 일일 예산 한도와 허용할 작업 폴더를 먼저 지정해 안전하게 시작해 보세요.",
+    "setupSteps": [],
+    "installNote": "🏡 공식 웹사이트(hollowmere.org) 무료 다운로드 · Apple Silicon(M1+) & macOS 13 이상 지원",
+    "links": {
+      "primaryLabel": "공식 홈페이지 다운로드",
+      "primaryUrl": "https://hollowmere.org/",
+      "secondaryLabel": "",
+      "secondaryUrl": ""
+    },
+    "brewCask": null,
+    "tags": ["AI", "AI에이전트", "자동화", "워크스페이스", "Claude", "ChatGPT", "Ollama", "생산성"],
+    "myStatus": "추천",
+    "myMemo": "",
+    "sourceNote": "직접 추가 (IT덕후 추천 앱)",
+    "sourceUrl": "",
+    "timestamp": "",
+    "addedAt": "2027-01-01"
   }
 ]
